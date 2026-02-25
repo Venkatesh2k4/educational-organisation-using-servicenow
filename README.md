@@ -7,7 +7,7 @@ A fully functional **Educational Management System** built on the ServiceNow Pla
 ## 🎬 Demo
 
 📺 **Watch Demo:**  
-[🔗 Click to View on Google Drive](https://drive.google.com/drive/folders/1rn7_u_wt7A0qxavlmT4C5aqSSn4QrMAM?usp=sharing)
+[🔗 Click to View on Google Drive](https://drive.google.com/file/d/1Z0kfEAao2T4r_YF4PMe4ldrbRDAhY-L5/view?usp=sharing)
 ---
 
 ## 👥 Team Members
